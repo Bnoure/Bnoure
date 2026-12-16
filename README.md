@@ -77,7 +77,7 @@ Added the `Mon 11 Sept 2023`
 
 Last update on Wed Dec 16 2026
 
-**16 day before 2027 ⏱**
+**15 day before 2027 ⏱**
 
-🤖 This README.md is updated with love, by Gabot ❤️
+🤖 This README.md is updated with wickedness, by Gabot ❤️
 
